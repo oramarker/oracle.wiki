@@ -1,0 +1,1 @@
+You can see metadata for SQL built-in functions with the dynamic performance views **V$SQLFN_METADATA** (which has general metadata) and **V$SQLFN_ARG_METADATA** (which has metadata about arguments).
